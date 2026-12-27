@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2947ad">
+  <meta name="description" content="منوی آنلاین کافه کاکتوس">
+  <title>کافه کاکتوس | منوی آنلاین</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <main>
+    <!-- صفحه خوشامدگویی -->
+    <section class="welcome-screen" id="welcome">
+      <div class="welcome-top">
+        <span class="eyebrow">CACTUS COFFEE HOUSE</span>
+        <div class="welcome-copy">
+          <!-- <h1>به کاکتوس<br>خوش اومدین</h1> -->
+          <span class="script-word"><br><br><br><br><br><br><br><br></span>
+        </div>
+        <!-- <p class="welcome-address">sip the moment</p> -->
+      </div>
+
+      <!-- <div class="cup-art" aria-hidden="true">
+        <svg viewBox="0 0 360 330" role="img">
+          <path class="splash"
+            d="M66 110 C37 79 55 54 43 33 C77 47 76 74 91 89 C92 57 113 37 129 12 C139 57 123 82 137 103 C151 78 175 73 190 51 C191 88 168 111 157 128" />
+          <path class="splash-line"
+            d="M78 120 C58 91 69 75 62 57 M117 101 C105 72 125 55 132 34 M153 121 C174 101 176 91 181 78" />
+          <path class="cup" d="M83 126 L276 126 L254 294 Q250 313 229 313 L130 313 Q108 312 105 291 Z" />
+          <path class="cup-rim" d="M78 126 Q177 105 281 126 Q291 130 279 139 Q180 157 82 140 Q68 136 78 126Z" />
+          <path class="handle" d="M273 158 Q333 139 329 194 Q325 246 261 238" />
+          <path class="cup-detail" d="M111 178 L125 185 M119 212 L135 219 M126 248 L143 255 M136 282 L151 288" />
+          <path class="coffee" d="M91 130 Q177 115 270 130 Q178 145 91 130Z" />
+          <path class="shine" d="M159 173 Q178 166 194 171" />
+        </svg>
+        <span class="art-spark spark-one"></span>
+        <span class="art-spark spark-two"></span>
+      </div> -->
+
+      <div class="welcome-bottom">
+        <div class="opening-hours"><strong>شنبه تا پنجشنبه</strong><span>۷ تا ۱۲:۳۰ <br> ۱۶ تا ۲۱</span></div>
+        <div class="opening-hours"><strong>جمعه</strong><span>‍۹ تا ۱۲:۳۰ <br> ۱۷ تا ۲۱</span></div>
+
+        <a class="enter-button" href="#menu" aria-label="ورود به منو"><span>منو</span><b>←</b></a>
+      </div>
+      <!-- <span class="welcome-index">01 / 02</span> -->
+    </section>
+
+    <!-- صفحه منو -->
+    <section class="menu-screen" id="menu">
+      <header class="app-header">
+        <a class="brand" href="#welcome" aria-label="صفحه اصلی کافه کاکتوس">
+          <!-- <span class="brand-mark">C</span> -->
+          <span><strong>کاکتوس</strong><small>CACTUS COFFEE</small></span>
+        </a>
+        <!-- <button class="icon-button notification-button" type="button" aria-label="اعلان‌ها">
+          <svg viewBox="0 0 24 24">
+            <path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4" />
+          </svg>
+        </button> -->
+      </header>
+
+      <section class="hero-copy">
+        <div>
+          <span class="section-kicker">A LITTLE BREAK, A LOT OF JOY</span>
+          <h2>طعم مورد نظر خودتون رو<br><em>اینجا </em>پیدا کنید</h2>
+          <p>sip the moment</p>
+        </div>
+        <!-- <div class="hero-stamp" aria-hidden="true"><span>CACTUS</span><b>since<br>2024</b></div> -->
+      </section>
+
+      <div class="menu-tools">
+        <label class="search-box">
+          <svg viewBox="0 0 24 24">
+            <circle cx="10.8" cy="10.8" r="6.8" />
+            <path d="m16 16 5 5" />
+          </svg>
+          <input id="searchInput" type="search" placeholder="چی دوست داری؟" autocomplete="off">
+        </label>
+        <button class="filter-button" id="filterButton" type="button" aria-label="نمایش همه محصولات">همه</button>
+      </div>
+
+      <nav class="category-tabs" aria-label="دسته‌بندی منو">
+        <button class="category-tab active" data-category="all">همه</button>
+        <button class="category-tab" data-category="coffee">قهوه‌ها</button>
+        <button class="category-tab" data-category="coffee-based">دارای ترکیبات قهوه</button>
+        <button class="category-tab" data-category="tea">بدون قهوه</button>
+        <button class="category-tab" data-category="cold">خنک و طراوت‌بخش</button>
+        <button class="category-tab" data-category="dessert">دسر</button>
+        <button class="category-tab" data-category="shake">شیک‌ها</button>
+      </nav>
+
+      <section class="product-section" data-section="coffee">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">COFFEE</span>
+            <h3>قهوه‌های متنوع</h3>
+          </div>
+        </div>
+
+        <div class="carousel-wrap">
+          <button class="carousel-arrow prev" type="button" aria-label="محصولات قبلی" data-target="coffee-track">‹
+          </button>
+          <div class="product-track" id="coffee-track">
+
+            <article class="product-card" data-category="coffee" data-name="اسپرسو">
+              <div class="product-image">
+                <img src="./espresso.jpg" alt="فنجان اسپرسو" loading="lazy">
+              </div>
+              <div class="product-info">
+                <h4>اسپرسو لاین ۷۰/۳۰ روبوستا</h4>
+                <p>مناسب برای شروع یک روز پرکار و نیاز به انرژی بیشتر</p>
+                <div class="product-footer">
+                  <strong>۹۰-۱۱۰ <small>هزار تومان</small></strong>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="coffee" data-name="اسپرسو">
+              <div class="product-image">
+                <img src="./espresso.jpg" alt="فنجان اسپرسو" loading="lazy">
+              </div>
+              <div class="product-info">
+                <h4>اسپرسو لاین ۷۰/۳۰ عربیکا</h4>
+                <p> متعادل با تلخی ملایم، مناسب برای تمرکز، کار و مطالعه</p>
+                <div class="product-footer">
+                  <strong>۱۳۰-۱۵۰ <small>هزار تومان</small></strong>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="coffee" data-name="اسپرسو">
+              <div class="product-image">
+                <img src="./espresso.jpg" alt="فنجان اسپرسو" loading="lazy">
+              </div>
+              <div class="product-info">
+                <h4>اسپرسو لاین ۵۰/۵۰</h4>
+                <p> ترکیبی متعادل از عطر و انرژی، مناسب مصرف روزانه و حفظ انرژی</p>
+                <div class="product-footer">
+                  <strong>۱۱۰-۱۳۰ <small>هزار تومان</small></strong>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="coffee" data-name="اسپرسو">
+              <div class="product-image">
+                <img src="./espresso.jpg" alt="اسپرسو" loading="lazy">
+              </div>
+              <div class="product-info">
+                <h4>اسپرسو لاین ۱۰۰ روبوستا</h4>
+                <p>پرکافئین و قوی، مناسب بیداری طولانی و افزایش انرژی</p>
+                <div class="product-footer">
+                  <strong>۸۵-۱۰۰ <small>هزار تومان</small></strong>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="coffee" data-name="اسپرسو">
+              <div class="product-image">
+                <img src="./espresso.jpg" alt="اسپرسو" loading="lazy">
+              </div>
+              <div class="product-info">
+                <h4>اسپرسو لاین ۱۰۰ عربیکا</h4>
+                <p> خوش‌عطر و ملایم، مناسب نوشیدن روزانه</p>
+                <div class="product-footer">
+                  <strong>۱۴۰-۱۶۰ <small>هزار تومان</small></strong>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="coffee" data-name="ترک">
+              <div class="product-image">
+                <img src="./turkish.jpeg" alt="ترک" loading="lazy">
+              </div>
+              <div class="product-info">
+                <h4>ترک</h4>
+                <p>خوش‌عطر و ملایم، مناسب برای فالگیرهای عزیز</p>
+                <div class="product-footer">
+                  <strong>۱۵۰ <small>هزار تومان</small></strong>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="coffee" data-name="یونانی">
+              <div class="product-image">
+                <img src="./greek.jpeg" alt="یونانی" loading="lazy">
+              </div>
+              <div class="product-info">
+                <h4>یونانی</h4>
+                <p> ترکیب قهوه‌ی ترک با شیر بخارداده شده</p>
+                <div class="product-footer">
+                  <strong>۱۸۰ <small>هزار تومان</small></strong>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <button class="carousel-arrow next" type="button" aria-label="محصولات بعدی" data-target="coffee-track">›
+          </button>
+        </div>
+      </section>
+
+      <section class="product-section" data-section="coffee-based">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">COFFEE BASED</span>
+            <h3>آیتم‌های دارای ترکیبات قهوه</h3>
+          </div>
+        </div>
+        <div class="carousel-wrap">
+          <button class="carousel-arrow prev" type="button" aria-label="محصولات قبلی" data-target="cold-track">‹
+          </button>
+          <div class="product-track" id="cold-track">
+            <article class="product-card" data-category="coffee-based" data-name=" آمریکانو">
+              <div class="product-image">
+                <img src="./americano.jpeg" alt=" آمریکانو" loading="lazy">
+              </div>
+              <div class="product-info">
+                <h4> آمریکانو</h4>
+                <p>اسپرسوی رقیق شده</p>
+                <div class="product-footer">
+                  <strong>۱۰۰ <small>هزار تومان</small></strong>
+                </div>
+              </div>
+            </article>
+            <article class="product-card" data-category="coffee-based" data-name="آیس آمریکانو">
+              <div class="product-image">
+                <img src="ice-americano.jpeg" alt="آیس آمریکانو" loading="lazy">
+              </div>
+              <div class="product-info">
+                <h4>آیس آمریکانو</h4>
+                <p>اسپرسوی رقیق شده همراه با یخ</p>
+                <div class="product-footer">
+                  <strong>۱۱۰ <small>هزار تومان</small></strong>
+                </div>
+              </div>
+            </article>
+            <article class="product-card" data-category="coffee-based" data-name="لاته">
+              <div class="product-image">
+                <img src="./latte.jpg" alt="لاته" loading="lazy">
+                <span class="product-tag">پیشنهاد باریستا</span>
+              </div>
+              <div class="product-info">
+                <h4>لاته</h4>
+                <p>اسپرسو و شیر بخارداده با بافتی لطیف ، طعمی ملایم و خامه‌ای</p>
+                <div class="product-footer">
+                  <strong>۱۷۰ <small>هزار تومان</small></strong>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="coffee-based" data-name="آیس لاته">
+              <div class="product-image">
+                <img src="./ice-latte.jpeg" alt="آیس لاته" loading="lazy">
+              </div>
+              <div class="product-info">
+                <h4>آیس لاته</h4>
+                <p>اسپرسو، یخ و شیر</p>
+                <div class="product-footer">
+                  <strong>۱۹۰ <small>هزار تومان</small></strong>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="coffee-based" data-name="کورتادو">
+              <div class="product-image">
+                <img src="./latte.jpg" alt="کورتادو" loading="lazy">
+              </div>
+              <div class="product-info">
+                <h4>کورتادو</h4>
+                <p>اسپرسو و شیر بخارداده با نسبت یک به یک</p>
+                <div class="product-footer">
+                  <strong>۱۳۰ <small>هزار تومان</small></strong>
+                </div>
+              </div>
+            </article>
+
+
+
+            <article class="product-card" data-category="coffee-based" data-name="کاپوچینو">
+              <div class="product-image">
+                <img src="cappuccino.jpeg" alt="کاپوچینو" loading="lazy">
+              </div>
+              <div class="product-info">
+                <h4>کاپوچینو</h4>
+                <p>ترکیب پودر کاپوچینو و شیر بخارداده شده</p>
+                <div class="product-footer">
+                  <strong>۱۶۰ <small>هزار تومان</small></strong>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="coffee-based" data-name="نسکافه">
+              <div class="product-image">
+                <img src="nescafe.jpeg" alt="نسکافه" loading="lazy">
+              </div>
+              <div class="product-info">
+                <h4>نسکافه</h4>
+                <p>ترکیب پودر نسکافه و شیر بخارداده شده</p>
+                <div class="product-footer">
+                  <strong>۱۶۰ <small>هزار تومان</small></strong>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="coffee-based" data-name="نسکافه-گلد">
+              <div class="product-image">
+                <img src="nescafe.jpeg" alt="نسکافه-گلد" loading="lazy">
+              </div>
+              <div class="product-info">
+                <h4>نسکافه گلد</h4>
+                <p>ترکیب قهوه‌ی گلد، شکر و شیر بخارداده شده</p>
+                <div class="product-footer">
+                  <strong>۲۰۰ <small>هزار تومان</small></strong>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="coffee-based" data-name="آفوگاتو">
+              <div class="product-image">
+                <img src="affogato.jpeg" alt="آفوگاتو" loading="lazy">
+              </div>
+              <div class="product-info">
+                <h4>آفوگاتو</h4>
+                <p>بستنی وانیلی و اسپرسو</p>
+                <div class="product-footer">
+                  <strong>۱۸۰ <small>هزار تومان</small></strong>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <button class="carousel-arrow next" type="button" aria-label="محصولات بعدی" data-target="cold-track">›
+          </button>
+        </div>
+
+      </section>
+
+      <section class="product-section" data-section="tea">
+        <div class="section-heading">
+          <div><span class="section-kicker">SLOW MOMENTS</span>
+            <h3>بدون قهوه</h3>
+          </div>
+          <!-- <span class="section-count">۰۳</span> -->
+        </div>
+        <div class="carousel-wrap">
+          <button class="carousel-arrow prev" type="button" aria-label="محصولات قبلی" data-target="tea-track">‹</button>
+          <div class="product-track" id="tea-track">
+            <article class="product-card" data-category="tea" data-name="دمنوش آرامش">
+              <div class="product-image"><img
+                  src="./karak.jpeg"
+                  alt="دمنوش گیاهی" loading="lazy"></div>
+              <div class="product-info">
+                <h4>چای کرک زعفرانی</h4>
+                <p>چای، زعفران، میخک، دارچین، شیرخشک، شکر، زنجبیل، شیر</p>
+                <div class="product-footer"><strong>۱۹۰ <small>هزار تومان</small></strong></button></div>
+              </div>
+            </article>
+            <article class="product-card" data-category="tea" data-name="دمنوش آرامش">
+              <div class="product-image"><img
+                  src="./karak.jpeg"
+                  alt="دمنوش گیاهی" loading="lazy"></div>
+                  <div class="product-info">
+                    <h4>چای کرک هل</h4>
+                    <p>چای، هل، میخک، هل، دارچین، شیرخشک، شکر، زنجبیل، شیر</p>
+                    <div class="product-footer"><strong>۱۹۰ <small>هزار تومان</small></strong></div>
+                  </div>
+                </article>
+                <article class="product-card" data-category="tea" data-name="چای سیاه">
+                  <div class="product-image"><img
+                    src="masala.jpeg"
+                    alt="چای" loading="lazy"></div>
+                    <div class="product-info">
+                      <h4>چای ماسالا</h4>
+                      <p>شیر، هل، زعفران، میخک، فلفل سیاه، دارچین</p>
+                      <div class="product-footer"><strong>۱۹۰ <small>هزار تومان</small></strong></div>
+                    </div>
+                  </article>
+                  <article class="product-card" data-category="tea" data-name="چای سیاه">
+                    <div class="product-image"><img
+                        src="pistachio.jpeg"
+                        alt="چای" loading="lazy"></div>
+                    <div class="product-info">
+                      <h4>شیر پسته زعفران</h4>
+                      <p>پودر پسته، زعفران، شکر، شیر بخارداده شده</p>
+                      <div class="product-footer"><strong>۲۳۰ <small>هزار تومان</small></strong></div>
+                    </div>
+                  </article>
+            <article class="product-card" data-category="tea" data-name="چای سیاه">
+              <div class="product-image"><img
+                  src="./hot-chocolate.jpeg"
+                  alt="چای" loading="lazy"></div>
+              <div class="product-info">
+                <h4>هات چاکلت</h4>
+                <p>پودر شکلات و شیر بخارداده شده</p>
+                <div class="product-footer"><strong>۱۹۰ <small>هزار تومان</small></strong></button></div>
+              </div>
+            </article>
+            <article class="product-card" data-category="tea" data-name="چای سیاه">
+              <div class="product-image"><img
+                  src="./hot-chocolate.jpeg"
+                  alt="چای" loading="lazy"></div>
+              <div class="product-info">
+                <h4>کرن فلکس چاکلت</h4>
+                <p>کرن فلکس بالشتی و هات‌چاکلت</p>
+                <div class="product-footer"><strong>۲۲۰ <small>هزار تومان</small></strong></div>
+              </div>
+            </article>
+            <article class="product-card" data-category="tea" data-name="چای سیاه">
+              <div class="product-image"><img
+                  src="./blue-chocolate.jpeg"
+                  alt="چای" loading="lazy"></div>
+              <div class="product-info">
+                <h4>بلو چاکلت رژیمی</h4>
+                <p>پودر شکلات با طعم بلوبری، شیرین شده با سوکرالوز و شیر بخارداده شده</p>
+                <div class="product-footer"><strong>۱۹۰ <small>هزار تومان</small></strong></div>
+              </div>
+            </article>
+            <article class="product-card" data-category="tea" data-name="چای سیاه">
+              <div class="product-image"><img
+                  src="./ginger-shot.jpeg"
+                  alt="چای" loading="lazy"></div>
+              <div class="product-info">
+                <h4>عصاره‌ی زنجبیل</h4>
+                <p>عصاره‌ی تازه‌ی زنجبیل همراه با لیموی تازه </p>
+                <div class="product-footer"><strong>۱۵۰ <small>هزار تومان</small></strong></div>
+              </div>
+            </article>
+            <article class="product-card" data-category="tea" data-name="چای سیاه">
+              <div class="product-image"><img
+                  src="tea.jpeg"
+                  alt="چای" loading="lazy"></div>
+              <div class="product-info">
+                <h4>چای سیاه</h4>
+                <p>چای کیسه‌ای ایرانی </p>
+                <div class="product-footer"><strong>۱۰۰ <small>هزار تومان</small></strong></div>
+              </div>
+            </article>
+            <article class="product-card" data-category="tea" data-name="چای سیاه">
+              <div class="product-image"><img
+                  src="green-tea.jpeg"
+                  alt="چای" loading="lazy"></div>
+              <div class="product-info">
+                <h4>چای سبز</h4>
+                <p>افزایش سوخت و ساز بدن، مناسب برای کاهش وزن، افزایش انرژی و هوشیاری </p>
+                <div class="product-footer"><strong>۱۳۰ <small>هزار تومان</small></strong></div>
+              </div>
+            </article>
+            <article class="product-card" data-category="tea" data-name="چای سیاه">
+              <div class="product-image"><img
+                  src="sour-tea.jpeg"
+                  alt="چای" loading="lazy"></div>
+              <div class="product-info">
+                <h4>چای ترش</h4>
+                <p>بهبود عملکرد قلب، کاهش التهاب، مناسب برای کاهش فشار خون و قند خون </p>
+                <div class="product-footer"><strong>۱۳۰ <small>هزار تومان</small></strong></div>
+              </div>
+            </article>
+            <article class="product-card" data-category="tea" data-name="چای سیاه">
+              <div class="product-image"><img
+                  src="./گل گاوزبان.jpeg"
+                  alt="چای" loading="lazy"></div>
+              <div class="product-info">
+                <h4>دمنوش گل گاو‌زبان</h4>
+                <p>آرامش بخش، تسکین سردرد، تقویت عملکرد کبد و کلیه، کاهش التهاب </p>
+                <div class="product-footer"><strong>۱۸۰ <small>هزار تومان</small></strong></div>
+              </div>
+            </article>
+            <article class="product-card" data-category="tea" data-name="چای سیاه">
+              <div class="product-image"><img
+                  src="./بابونه.jpeg"
+                  alt="چای" loading="lazy"></div>
+              <div class="product-info">
+                <h4>دمنوش بابونه</h4>
+                <p>کاهش اضطراب، استرس و اختلالات گوارشی </p>
+                <div class="product-footer"><strong>۱۵۰ <small>هزار تومان</small></strong></div>
+              </div>
+            </article>
+            <article class="product-card" data-category="tea" data-name="چای سیاه">
+              <div class="product-image"><img
+                  src="آویشن.jpeg"
+                  alt="چای" loading="lazy"></div>
+              <div class="product-info">
+                <h4>دمنوش آویشن</h4>
+                <p>پیشگیری از سرماخوردگی و عفونت، آرامش بخش، بهبود اختلالات گواراشی </p>
+                <div class="product-footer"><strong>۱۵۰ <small>هزار تومان</small></strong></div>
+              </div>
+            </article>
+          </div>
+          <button class="carousel-arrow next" type="button" aria-label="محصولات بعدی" data-target="tea-track">›</button>
+        </div>
+      </section>
+
+      <section class="product-section" data-section="cold">
+        <div class="section-heading">
+          <div><span class="section-kicker">COFFEE BASED</span>
+            <h3>خنک و طراوت‌بخش</h3>
+          </div>
+          <!-- <span class="section-count">.2</span> -->
+        </div>
+        <div class="carousel-wrap">
+          <button class="carousel-arrow prev" type="button" aria-label="محصولات قبلی"
+            data-target="cold-drinks-track">‹</button>
+          <div class="product-track" id="cold-drinks-track">
+            <article class="product-card" data-category="cold" data-name="موهیتو">
+              <div class="product-image"><img src="./موهیتو.jpg" alt="لاته" loading="lazy"><span class="product-tag">
+              </div>
+              <div class="product-info">
+                <h4>موهیتو</h4>
+                <p>خنک و طراوت‌بخش</p>
+                <div class="product-footer"><strong>۱۸۰ <small>هزار تومان</small></strong></div>
+              </div>
+            </article>
+            <article class="product-card" data-category="cold" data-name="موهیتو">
+              <div class="product-image"><img src="./شیر موز.jpeg" alt="لاته" loading="lazy"><span class="product-tag">
+              </div>
+              <div class="product-info">
+                <h4>شیرموز</h4>
+                <p>مقوی، خنک و خامه‌ای</p>
+                <div class="product-footer"><strong>۲۰۰ <small>هزار تومان</small></strong></div>
+              </div>
+            </article>
+        
+
+          </div>
+          <button class="carousel-arrow next" type="button" aria-label="محصولات بعدی"
+            data-target="cold-drinks-track">›</button>
+        </div>
+      </section>
+
+      <section class="product-section" data-section="dessert">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">DESSERT</span>
+            <h3>دسرها</h3>
+          </div>
+        </div>
+        <div class="carousel-wrap">
+          <button class="carousel-arrow prev" type="button" aria-label="محصولات قبلی"
+            data-target="dessert-track">‹</button>
+          <div class="product-track" id="dessert-track">
+            <article class="product-card" data-category="dessert" data-name="کیک روز">
+              <div class="product-image">
+                <img src="./کیک روز.jpeg"
+                  alt="کیک روز" loading="lazy">
+              </div>
+              <div class="product-info">
+                <h4>کیک روز</h4>
+                <p>کیک تازه‌ی روز</p>
+                <div class="product-footer"><strong>۱۲۰ <small>هزار تومان</small></strong></div>
+              </div>
+            </article>
+            <article class="product-card" data-category="dessert" data-name="کوکی">
+              <div class="product-image">
+                <img src="./کوکی.jpeg"
+                  alt="کوکی" loading="lazy">
+              </div>
+              <div class="product-info">
+                <h4>کوکی</h4>
+                <p>کوکی تازه و خوش‌طعم</p>
+                <div class="product-footer"><strong>۸۰ <small>هزار تومان</small></strong></div>
+              </div>
+            </article>
+          </div>
+          <button class="carousel-arrow next" type="button" aria-label="محصولات بعدی"
+            data-target="dessert-track">›</button>
+        </div>
+      </section>
+
+<section class="product-section" data-section="shake">
+        <div class="section-heading">
+          <div><span class="section-kicker">SWEET LITTLE THINGS</span>
+            <h3>شیک‌ها</h3>
+          </div>
+        </div>
+        <div class="carousel-wrap">
+          <button class="carousel-arrow prev" type="button" aria-label="محصولات قبلی"
+            data-target="shake-track">‹</button>
+          <div class="product-track" id="shake-track">
+            <article class="product-card" data-category="shake" data-name="چیزکیک">
+              <div class="product-image"><img
+                  src="./شیک وانیل.jpeg"
+                  alt="چیزکیک" loading="lazy"></div>
+              <div class="product-info">
+                <h4>شیک وانیل</h4>
+                <p>بستنی وانیلی، سیروپ وانلیل، شیر</p>
+                <div class="product-footer"><strong>۲۳۰ <small>هزار تومان</small></strong></button></div>
+              </div>
+            </article>
+            <article class="product-card" data-category="shake" data-name="چیزکیک">
+              <div class="product-image"><img
+                  src="شیک شکلات.jpeg"
+                  alt="چیزکیک" loading="lazy"></div>
+              <div class="product-info">
+                <h4>شیک شکلات</h4>
+                <p>بستنی شکلاتی، سیروپ شکلات، شیر</p>
+                <div class="product-footer"><strong>۲۸۰ <small>هزار تومان</small></strong></button></div>
+              </div>
+            </article>
+            <article class="product-card" data-category="shake" data-name="چیزکیک">
+              <div class="product-image"><img
+                  src="./شیک نوتلا.jpeg"
+                  alt="چیزکیک" loading="lazy"></div>
+              <div class="product-info">
+                <h4>شیک نوتلا</h4>
+                <p>بستنی شکلاتی، سیروپ شکلات، نوتلا، شیر</p>
+                <div class="product-footer"><strong>۳۱۰ <small>هزار تومان</small></strong></button></div>
+              </div>
+            </article>
+            <article class="product-card" data-category="shake" data-name="چیزکیک">
+              <div class="product-image"><img
+                  src="./شیک موز نوتلا.jpeg"
+                  alt="چیزکیک" loading="lazy"></div>
+              <div class="product-info">
+                <h4>شیک موز نوتلا</h4>
+                <p>بستنی شکلاتی، سیروپ شکلات، نوتلا، موز، شیر</p>
+                <div class="product-footer"><strong>۳۳۰ <small>هزار تومان</small></strong></button></div>
+              </div>
+            </article>
+          </div>
+          <button class="carousel-arrow next" type="button" aria-label="محصولات بعدی"
+            data-target="shake-track">›</button>
+        </div>
+      </section>
+
+      <footer class="menu-footer">
+        <div class="footer-logo">کاکتوس</div>
+        <p>آباده، خیابان سهند<br>09178522579</p>
+        <!-- <small>© Cactus Cafe</small> -->
+      </footer>
+
+      <nav class="bottom-nav" aria-label="منوی پایین">
+        <!-- <a href="#welcome" aria-label="خانه"><span class="nav-icon">⌂</span><small>خانه</small></a> -->
+        <a href="#menu" class="selected" aria-label="منو"><span class="nav-icon">☷</span><small>منو</small></a>
+        <!-- <a href="#menu" aria-label="علاقه‌مندی‌ها"><span class="nav-icon">♡</span><small>علاقه‌مندی</small></a> -->
+        <!-- <a href="#contact" aria-label="تماس"><span class="nav-icon">⌖</span><small>تماس</small></a> -->
+      </nav>
+    </section>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+
+</html>
